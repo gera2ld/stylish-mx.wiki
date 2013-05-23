@@ -1,7 +1,7 @@
 Welcome to the wiki page of **Stylish for Maxthon**!
 * [FAQ](wiki/FAQ)
 * [Changelog](wiki/changelog)
-* [Multilingual](http://github.com/gera2ld/Violentmonkey/wiki/i18n)
+* [Multilingual](http://github.com/gera2ld/Stylish-for-Opera/wiki/i18n)
 * 中文用户[点此](http://lonelyatom.diandian.com/addons/maxthon/stylish-zh)。
 
 Donate
