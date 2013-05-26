@@ -1,10 +1,7 @@
 Welcome to the wiki page of **Stylish for Maxthon**!
 * [Multilingual](http://github.com/gera2ld/Stylish-for-Opera/wiki/i18n)
+* [About](http://github.com/gera2ld/Stylish-for-Opera/wiki/About)
 * 中文用户[点此](http://lonelyatom.diandian.com/addons/maxthon/stylish-zh)。
-
-Donate
----
-Alipay: <https://me.alipay.com/gera2ld>
 
 Introduction
 ---
@@ -23,11 +20,3 @@ Downloads
 * [Official release](http://extension.maxthon.com/detail/index.php?view_id=1711)
 * [Stylish 2 for Maxthon (the latest version)](wiki/stylish.mxaddon): requires Maxthon 4, recommended
 * [Stylish 1 for Maxthon](wiki/stylish1.mxaddon): compatible with Maxthon 3
-
-About
----
-* Author:
- * Gerald \<<gera2ld@163.com>\>
-* Translators: (sorted by submit time)
- * zh: Gerald
- * fr: 10ours
