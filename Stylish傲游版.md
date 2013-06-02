@@ -1,4 +1,7 @@
-_Click [here](.) for an English support page._
+欢迎来到**Stylish傲游版**的支持页面！
+* [多国语言支持](wiki/i18n)
+* [关于](http://github.com/gera2ld/Stylish-for-Opera/wiki/About)
+* Click [here](.) for an English support page.
 
 简介
 ---
