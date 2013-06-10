@@ -3,6 +3,8 @@
 * [关于](http://github.com/gera2ld/Stylish-for-Opera/wiki/About)
 * Click [here](.) for an English support page.
 
+[![捐助](https://img.alipay.com/sys/personalprod/style/mc/btn-index.png)](http://me.alipay.com/gera2ld)
+
 简介
 ---
 Stylish是一个快速从userstyles.org上应用CSS样式的扩展，此为Stylish for Opera的傲游移植版。
