@@ -13,7 +13,7 @@ Stylish是一个快速从userstyles.org上应用CSS样式的扩展，此为Styli
 特点
 ---
 1. 从<http://userstyles.org>安装和更新样式表。
-1. 导出样式为*.user.css*/*.json*并打包成一个zip文件。
+1. 导出样式为`.user.css` / `.json`并打包成一个zip文件。
 1. 支持安装导出的样式文件。
 1. 支持 *domain* / *regexp* / *url-prefix* / *url* 四种匹配规则。
 1. 支持[Alternative style sheets](http://www.w3.org/Style/Examples/007/alternatives.en.html)。

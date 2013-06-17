@@ -13,7 +13,7 @@ Stylish facilitates modification of the way websites look. This extension lets y
 Features
 ---
 1. Install and update stylesheets from <http://userstyles.org>.
-1. Export to _.user.css_ / _.json_ files within a zip file.
+1. Export to `.user.css` / `.json` files within a zip file.
 1. Install exported style files.
 1. Match URLs according to four types of rules: *domain* / *regexp* / *url-prefix* / *url*.
 1. Support [alternative style sheets](http://www.w3.org/Style/Examples/007/alternatives.en.html).
